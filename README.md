@@ -1,6 +1,6 @@
 # Global Intelligence Agent (GIA)
 
-**Project 001 · opc|贝多丰**
+**Project 001 · opc|白泽**
 
 An AI-powered intelligence pipeline for monitoring global AI and Web3 projects,
 generating bilingual summaries, and delivering human-reviewed reports.
@@ -32,3 +32,18 @@ Telegram human-review bot, n8n scheduling, client pilot.
 
 No secrets in this repo. Keys come from environment variables only.
 See [docs/security.md](docs/security.md) and [AGENTS.md](AGENTS.md).
+
+## 直接用（中文傻瓜版）
+
+借AI之翼，立财富之基，守修行之魂。
+
+```bash
+python3 gia.py demo    # 立刻生成最新简报 examples/sample-report.md
+python3 gia.py serve   # 网页版 http://127.0.0.1:8768
+./start.sh             # 一键启动网页版
+python3 src/pipeline.py --limit 5 --json   # 带 JSON 导出
+```
+
+中文摘要：无 Key 时为占位（不编造）；把免费模型 Key 填进 `.env` 的
+`MODEL_API_KEY`（OpenRouter 或 OrcaRouter 等 OpenAI 兼容接口，改
+`MODEL_API_BASE`/`MODEL_NAME` 即可，Key 不进聊天/GitHub），再跑即自动生成。
