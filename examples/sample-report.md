@@ -1,7 +1,7 @@
-# GIA Sample Report — 2026-12-16 15:53 UTC
+# GIA Sample Report — 2026-12-21 16:28 UTC
 
 > Auto-collected from official public RSS. Every item keeps its original link.
-> Chinese summaries are template placeholders until a model API is connected.
+> Chinese summaries are template placeholders until a model API key is set.
 > Human review required before any publication.
 
 ## Source status
@@ -11,6 +11,7 @@
 - Ethereum Foundation Blog: ok (5 items)
 - Arbitrum Blog: ok (5 items)
 - GitHub Changelog: ok (5 items)
+- model_api: template: no model API key in environment
 
 ## Briefs (25 after dedupe)
 
@@ -29,6 +30,14 @@
 - EN: Elysium launches on mainnet, bringing Arbitrum execution to Hyperliquid with 100 ms blocks and 25% of sequencer revenue committed to builders.
 - ZH: （待模型API生成中文摘要）原文标题：Elysium Joins the Programmable Economy
 - Original: https://blog.arbitrum.io/elysium-joins-the-programmable-economy/
+
+### [4/5] Introducing OpenAI Voyager
+
+- Source: OpenAI Blog (ai_company) · Category: general
+- Published: Mon, 21 Dec 2026 14:00:00 GMT
+- EN: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+- ZH: （待模型API生成中文摘要）原文标题：Introducing OpenAI Voyager
+- Original: https://openai.com/index/voyager
 
 ### [4/5] Introducing the Arbitrum Stablecoin Growth Program
 
@@ -70,53 +79,69 @@
 - ZH: （待模型API生成中文摘要）原文标题：Glamsterdam Hoodi Testnet Reschedule
 - Original: https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule
 
-### [3/5] ArbOS Elara: Compliance Filtering, Priority Fee Support
+### [3/5] Arbitrum Roadmap for Post-Quantum and AI-Resistant Security in 2027
 
-- Source: Arbitrum Blog (web3_project) · Category: product_update
-- Published: Thu, 20 Aug 2026 17:31:09 GMT
-- EN: Following approval through Arbitrum governance , the ArbOS Elara upgrade is now live on the Arbitrum Platform, bringing new capabilities to dedicated blockchains and important improvements to Arbitrum One . New for dedicated blockchains: Protocol-level compliance filtering Custom
-- ZH: （待模型API生成中文摘要）原文标题：ArbOS Elara: Compliance Filtering, Priority Fee Support
-- Original: https://blog.arbitrum.io/arbos-elara/
+- Source: Arbitrum Blog (web3_project) · Category: ecosystem
+- Published: Thu, 17 Dec 2026 19:01:21 GMT
+- EN: Arbitrum's roadmap to make the Arbitrum Platform post-quantum and AI-resistant, and what it means for users and developers.
+- ZH: （待模型API生成中文摘要）原文标题：Arbitrum Roadmap for Post-Quantum and AI-Resistant Security in 2027
+- Original: https://blog.arbitrum.io/post-quantum-roadmap-2027/
 
-### [2/5] How Deutsche Telekom turns conversation into connection
+### [3/5] GitHub Apps now trust Actions workflows as credentials
+
+- Source: GitHub Changelog (developer) · Category: security
+- Published: Fri, 18 Dec 2026 19:13:01 +0000
+- EN: As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first o
+- ZH: （待模型API生成中文摘要）原文标题：GitHub Apps now trust Actions workflows as credentials
+- Original: https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
+
+### [2/5] GPT-Ada helps physicists make progress on decades-old problems
 
 - Source: OpenAI Blog (ai_company) · Category: model_release
-- Published: Wed, 16 Dec 2026 00:00:00 GMT
-- EN: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
-- ZH: （待模型API生成中文摘要）原文标题：How Deutsche Telekom turns conversation into connection
-- Original: https://openai.com/business/customer-stories/deutsche-telekom-iaw
+- Published: Mon, 21 Dec 2026 06:00:00 GMT
+- EN: In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
+- ZH: （待模型API生成中文摘要）原文标题：GPT-Ada helps physicists make progress on decades-old problems
+- Original: https://openai.com/index/gpt-ada-physics
 
-### [2/5] Dynamic Weird Machine Programming
+### [2/5] The next generation of game development
 
 - Source: OpenAI Blog (ai_company) · Category: model_release
-- Published: Tue, 15 Dec 2026 18:00:00 GMT
-- EN: OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-- ZH: （待模型API生成中文摘要）原文标题：Dynamic Weird Machine Programming
-- Original: https://openai.com/index/dynamic-weird-machine-programming
+- Published: Mon, 21 Dec 2026 05:44:00 GMT
+- EN: OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
+- ZH: （待模型API生成中文摘要）原文标题：The next generation of game development
+- Original: https://openai.com/index/next-generation-game-development
 
-### [2/5] The judgement bubble
+### [2/5] Staying in the loop: Measuring human oversight of agent-mediated AI research
 
 - Source: OpenAI Blog (ai_company) · Category: general
-- Published: Tue, 15 Dec 2026 18:00:00 GMT
-- EN: Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-- ZH: （待模型API生成中文摘要）原文标题：The judgement bubble
-- Original: https://openai.com/index/the-judgement-bubble
+- Published: Fri, 18 Dec 2026 11:30:00 GMT
+- EN: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
+- ZH: （待模型API生成中文摘要）原文标题：Staying in the loop: Measuring human oversight of agent-mediated AI research
+- Original: https://openai.com/index/human-oversight-of-ai-research
 
-### [2/5] AI use is accelerating. So is the gap between companies.
-
-- Source: OpenAI Blog (ai_company) · Category: general
-- Published: Tue, 15 Dec 2026 06:00:00 GMT
-- EN: Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
-- ZH: （待模型API生成中文摘要）原文标题：AI use is accelerating. So is the gap between companies.
-- Original: https://openai.com/index/enterprise-ai-in-2027
-
-### [2/5] How Meesho lets AI clear low-risk pull requests
+### [2/5] How we built Intelligent UI in ChatGPT
 
 - Source: OpenAI Blog (ai_company) · Category: model_release
-- Published: Tue, 15 Dec 2026 08:00:00 GMT
-- EN: Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-- ZH: （待模型API生成中文摘要）原文标题：How Meesho lets AI clear low-risk pull requests
-- Original: https://openai.com/business/customer-stories/meesho-code-review-codex
+- Published: Fri, 18 Dec 2026 08:00:00 GMT
+- EN: Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
+- ZH: （待模型API生成中文摘要）原文标题：How we built Intelligent UI in ChatGPT
+- Original: https://openai.com/index/how-we-built-intelligent-ui
+
+### [2/5] Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+
+- Source: Google DeepMind Blog (ai_company) · Category: model_release
+- Published: Wed, 16 Dec 2026 20:03:38 +0000
+- EN: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+- ZH: （待模型API生成中文摘要）原文标题：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+- Original: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+
+### [2/5] Advancing frontier cyber defense with Gemini Titanium
+
+- Source: Google DeepMind Blog (ai_company) · Category: model_release
+- Published: Wed, 16 Dec 2026 16:00:35 +0000
+- EN: Advancing frontier cyber defense with Gemini Titanium
+- ZH: （待模型API生成中文摘要）原文标题：Advancing frontier cyber defense with Gemini Titanium
+- Original: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
 
 ### [2/5] Lyria 4: Evolving music generation into co-production
 
@@ -142,22 +167,6 @@
 - ZH: （待模型API生成中文摘要）原文标题：Gemini Decision 2: A frontier decision model
 - Original: https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
 
-### [2/5] Easing power grid congestion
-
-- Source: Google DeepMind Blog (ai_company) · Category: general
-- Published: Fri, 11 Dec 2026 14:59:34 +0000
-- EN: CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
-- ZH: （待模型API生成中文摘要）原文标题：Easing power grid congestion
-- Original: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
-
-### [2/5] Accurate, robust transcription for real-world audio
-
-- Source: Google DeepMind Blog (ai_company) · Category: general
-- Published: Thu, 10 Dec 2026 17:06:40 +0000
-- EN: Accurate, robust transcription for real-world audio
-- ZH: （待模型API生成中文摘要）原文标题：Accurate, robust transcription for real-world audio
-- Original: https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
-
 ### [2/5] Devcon 8 India Recap: Four Days in Mumbai, and What's Next
 
 - Source: Ethereum Foundation Blog (web3_project) · Category: ecosystem
@@ -174,42 +183,34 @@
 - ZH: （待模型API生成中文摘要）原文标题：How to Compete for Transaction Priority on Arbitrum
 - Original: https://blog.arbitrum.io/competing-for-transaction-priority-on-arbitrum/
 
-### [2/5] Download GitHub Enterprise Server licenses with the REST API
-
-- Source: GitHub Changelog (developer) · Category: product_update
-- Published: Wed, 16 Dec 2026 14:49:35 +0000
-- EN: GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared f
-- ZH: （待模型API生成中文摘要）原文标题：Download GitHub Enterprise Server licenses with the REST API
-- Original: https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/
-
-### [2/5] Weekly scheduled AI scans for repositories
-
-- Source: GitHub Changelog (developer) · Category: general
-- Published: Wed, 16 Dec 2026 11:50:25 +0000
-- EN: You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly scheduled AI scans for repositories appeared first on The GitHu
-- ZH: （待模型API生成中文摘要）原文标题：Weekly scheduled AI scans for repositories
-- Original: https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/
-
-### [2/5] Secret scanning adds detectors for Datadog and Siemens
-
-- Source: GitHub Changelog (developer) · Category: general
-- Published: Wed, 16 Dec 2026 02:20:04 +0000
-- EN: Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog .
-- ZH: （待模型API生成中文摘要）原文标题：Secret scanning adds detectors for Datadog and Siemens
-- Original: https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/
-
-### [2/5] On-demand secret scanning expands to VS Code Chat
-
-- Source: GitHub Changelog (developer) · Category: product_update
-- Published: Wed, 16 Dec 2026 02:12:13 +0000
-- EN: On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on Th
-- ZH: （待模型API生成中文摘要）原文标题：On-demand secret scanning expands to VS Code Chat
-- Original: https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/
-
-### [2/5] GitHub Copilot models deprecated on December 14, 2026
+### [2/5] GPT-Ada is now in private preview for GitHub Copilot
 
 - Source: GitHub Changelog (developer) · Category: model_release
-- Published: Tue, 15 Dec 2026 21:59:30 +0000
-- EN: As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on
-- ZH: （待模型API生成中文摘要）原文标题：GitHub Copilot models deprecated on December 14, 2026
-- Original: https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/
+- Published: Mon, 21 Dec 2026 14:43:59 +0000
+- EN: OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .
+- ZH: （待模型API生成中文摘要）原文标题：GPT-Ada is now in private preview for GitHub Copilot
+- Original: https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/
+
+### [2/5] Code scanning webhook for completed SARIF uploads
+
+- Source: GitHub Changelog (developer) · Category: product_update
+- Published: Mon, 21 Dec 2026 08:46:08 +0000
+- EN: You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The
+- ZH: （待模型API生成中文摘要）原文标题：Code scanning webhook for completed SARIF uploads
+- Original: https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/
+
+### [2/5] GitHub Copilot models deprecated on December 18, 2026
+
+- Source: GitHub Changelog (developer) · Category: model_release
+- Published: Fri, 18 Dec 2026 19:18:01 +0000
+- EN: As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The Gi
+- ZH: （待模型API生成中文摘要）原文标题：GitHub Copilot models deprecated on December 18, 2026
+- Original: https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
+
+### [2/5] Gemini Helium in GitHub Copilot
+
+- Source: GitHub Changelog (developer) · Category: model_release
+- Published: Fri, 18 Dec 2026 18:58:43 +0000
+- EN: Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .
+- ZH: （待模型API生成中文摘要）原文标题：Gemini Helium in GitHub Copilot
+- Original: https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/
