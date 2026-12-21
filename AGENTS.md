@@ -1,6 +1,6 @@
 # AGENTS.md
 ## Project
-Global Intelligence Agent (GIA) — Project 001 by opc|贝多丰
+Global Intelligence Agent (GIA) — Project 001 by opc|白泽
 ## Mission
 Build an AI-powered intelligence pipeline for monitoring public information
 from AI and Web3 projects, producing bilingual, source-traceable briefs.
